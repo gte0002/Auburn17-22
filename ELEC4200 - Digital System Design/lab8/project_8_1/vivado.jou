@@ -1,0 +1,14 @@
+#-----------------------------------------------------------
+# Vivado v2021.1 (64-bit)
+# SW Build 3247384 on Thu Jun 10 19:36:33 MDT 2021
+# IP Build 3246043 on Fri Jun 11 00:30:35 MDT 2021
+# Start of session at: Thu Apr  7 17:34:22 2022
+# Process ID: 4684
+# Current directory: G:/ELEC4200/lab8/project_8_1
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent2824 G:\ELEC4200\lab8\project_8_1\project_8_1.xpr
+# Log file: G:/ELEC4200/lab8/project_8_1/vivado.log
+# Journal file: G:/ELEC4200/lab8/project_8_1\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project -read_only G:/ELEC4200/lab8/project_8_1/project_8_1.xpr
+update_compile_order -fileset sources_1

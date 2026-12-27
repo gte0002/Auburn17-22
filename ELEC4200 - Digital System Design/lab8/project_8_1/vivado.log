@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2021.1 (64-bit)
+# SW Build 3247384 on Thu Jun 10 19:36:33 MDT 2021
+# IP Build 3246043 on Fri Jun 11 00:30:35 MDT 2021
+# Start of session at: Thu Apr  7 17:34:22 2022
+# Process ID: 4684
+# Current directory: G:/ELEC4200/lab8/project_8_1
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent2824 G:\ELEC4200\lab8\project_8_1\project_8_1.xpr
+# Log file: G:/ELEC4200/lab8/project_8_1/vivado.log
+# Journal file: G:/ELEC4200/lab8/project_8_1\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project -read_only G:/ELEC4200/lab8/project_8_1/project_8_1.xpr
+INFO: [Project 1-313] Project file moved from 'C:/Users/gte0002/lab8_mod/project_8_1' since last save.
+Scanning sources...
+Finished scanning sources
+WARNING: [Project 1-229] Project 'project_8_1.xpr' is read-only and therefore could not be upgraded for this version of Vivado.  Use 'File | Save Project As...' if you wish to save an upgraded copy.
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/Xilinx/Vivado/2021.1/data/ip'.
+open_project: Time (s): cpu = 00:00:13 ; elapsed = 00:00:05 . Memory (MB): peak = 1133.125 ; gain = 0.000
+update_compile_order -fileset sources_1
+exit
+INFO: [Common 17-206] Exiting Vivado at Thu Apr  7 18:15:20 2022...
