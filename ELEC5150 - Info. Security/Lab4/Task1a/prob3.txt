@@ -1,4 +1,0 @@
- In really simple words
-promiscuous mode is one in which all the packets are sent to a computer or sniffed by sniffer and not only those which are addressed to it whereas in a non promiscuous mode only those packets are send to the computer or sniffed by sniffer which are addressed to it.
- 
-For demonstration let’s consider a scenario where we have twovirtual machines, say A and B , with sniffex running on A and B tries to ping a random IP address. Now in non promiscuous mode I found that no packet is sniffed at A other then those with destination address of A as shown below
