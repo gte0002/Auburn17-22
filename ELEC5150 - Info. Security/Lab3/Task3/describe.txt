@@ -1,0 +1,7 @@
+After setting as a valid CA we get a new screen when checking the certificate. 
+Now we can see the validity, public key info, and more. See picture step1_4.
+
+After modifying a byte in the server, we are no longer able to get an ssl connection to the server
+
+After changing to go to localhost, we get the same thing as when we go directly to PKILabServer.
+

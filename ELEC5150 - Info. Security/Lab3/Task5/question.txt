@@ -1,0 +1,2 @@
+digital signatures are useful to help ensure the integrity of the message. This helps to kno who it came from,
+and if the message has been tampered with.
