@@ -1,0 +1,10 @@
+Vivado Simulator v2021.1
+Copyright 1986-1999, 2001-2021 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2021.1/bin/unwrapped/win64.o/xelab.exe -wto ea8b30f07da14a6da31ddd1176375ac4 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot Top_Level_tb_behav xil_defaultlib.Top_Level_tb xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+WARNING: [VRFC 10-3091] actual bit length 32 differs from formal bit length 16 for port 'b' [C:/Users/bobog/Desktop/School/ELEC5200/CPUDesignProject/CPUDesignProject.srcs/sources_1/new/Top_Level.v:55]
+WARNING: [VRFC 10-3091] actual bit length 32 differs from formal bit length 16 for port 'b' [C:/Users/bobog/Desktop/School/ELEC5200/CPUDesignProject/CPUDesignProject.srcs/sources_1/new/Top_Level.v:80]
+Completed static elaboration
+INFO: [XSIM 43-4323] No Change in HDL. Linking previously generated obj files to create kernel

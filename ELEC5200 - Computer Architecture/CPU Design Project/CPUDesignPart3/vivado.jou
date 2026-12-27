@@ -1,0 +1,43 @@
+#-----------------------------------------------------------
+# Vivado v2021.1 (64-bit)
+# SW Build 3247384 on Thu Jun 10 19:36:33 MDT 2021
+# IP Build 3246043 on Fri Jun 11 00:30:35 MDT 2021
+# Start of session at: Sun Mar 13 21:52:46 2022
+# Process ID: 18004
+# Current directory: C:/Users/bobog/Desktop/School/ELEC5200/CPUDesignPart3
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent11240 C:\Users\bobog\Desktop\School\ELEC5200\CPUDesignPart3\CPUDesignPart3.xpr
+# Log file: C:/Users/bobog/Desktop/School/ELEC5200/CPUDesignPart3/vivado.log
+# Journal file: C:/Users/bobog/Desktop/School/ELEC5200/CPUDesignPart3\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/bobog/Desktop/School/ELEC5200/CPUDesignPart3/CPUDesignPart3.xpr
+update_compile_order -fileset sources_1
+set_property SOURCE_SET sources_1 [get_filesets sim_1]
+close [ open C:/Users/bobog/Desktop/School/ELEC5200/CPUDesignPart3/CPUDesignPart3.srcs/sim_1/new/branch_control_tb.v w ]
+add_files -fileset sim_1 C:/Users/bobog/Desktop/School/ELEC5200/CPUDesignPart3/CPUDesignPart3.srcs/sim_1/new/branch_control_tb.v
+update_compile_order -fileset sim_1
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top branch_control_tb [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode All [current_project]
+update_compile_order -fileset sim_1
+launch_simulation
+source branch_control_tb.tcl
+close_sim
+set_property SOURCE_SET sources_1 [get_filesets sim_1]
+close [ open C:/Users/bobog/Desktop/School/ELEC5200/CPUDesignPart3/CPUDesignPart3.srcs/sim_1/new/reg_file_tb.v w ]
+add_files -fileset sim_1 C:/Users/bobog/Desktop/School/ELEC5200/CPUDesignPart3/CPUDesignPart3.srcs/sim_1/new/reg_file_tb.v
+update_compile_order -fileset sim_1
+launch_simulation
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top reg_file_tb [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode All [current_project]
+update_compile_order -fileset sim_1
+launch_simulation
+source reg_file_tb.tcl
+close_sim

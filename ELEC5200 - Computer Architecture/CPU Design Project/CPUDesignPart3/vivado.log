@@ -1,0 +1,210 @@
+#-----------------------------------------------------------
+# Vivado v2021.1 (64-bit)
+# SW Build 3247384 on Thu Jun 10 19:36:33 MDT 2021
+# IP Build 3246043 on Fri Jun 11 00:30:35 MDT 2021
+# Start of session at: Sun Mar 13 21:52:46 2022
+# Process ID: 18004
+# Current directory: C:/Users/bobog/Desktop/School/ELEC5200/CPUDesignPart3
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent11240 C:\Users\bobog\Desktop\School\ELEC5200\CPUDesignPart3\CPUDesignPart3.xpr
+# Log file: C:/Users/bobog/Desktop/School/ELEC5200/CPUDesignPart3/vivado.log
+# Journal file: C:/Users/bobog/Desktop/School/ELEC5200/CPUDesignPart3\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/bobog/Desktop/School/ELEC5200/CPUDesignPart3/CPUDesignPart3.xpr
+WARNING: [filemgmt 56-3] Default IP Output Path : Could not find the directory 'C:/Users/bobog/Desktop/School/ELEC5200/CPUDesignPart3/CPUDesignPart3.gen/sources_1'.
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/Xilinx/Vivado/2021.1/data/ip'.
+update_compile_order -fileset sources_1
+set_property SOURCE_SET sources_1 [get_filesets sim_1]
+close [ open C:/Users/bobog/Desktop/School/ELEC5200/CPUDesignPart3/CPUDesignPart3.srcs/sim_1/new/branch_control_tb.v w ]
+add_files -fileset sim_1 C:/Users/bobog/Desktop/School/ELEC5200/CPUDesignPart3/CPUDesignPart3.srcs/sim_1/new/branch_control_tb.v
+update_compile_order -fileset sim_1
+set_property top branch_control_tb [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+update_compile_order -fileset sim_1
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-12493] Simulation top is 'branch_control_tb'
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/bobog/Desktop/School/ELEC5200/CPUDesignPart3/CPUDesignPart3.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from 'D:/Xilinx/Vivado/2021.1/tps/boost_1_72_0'
+INFO: [SIM-utils-54] Inspecting design source files for 'branch_control_tb' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/bobog/Desktop/School/ELEC5200/CPUDesignPart3/CPUDesignPart3.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj branch_control_tb_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/bobog/Desktop/School/ELEC5200/CPUDesignPart3/CPUDesignPart3.srcs/sources_1/new/branch_control.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module branch_control
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/bobog/Desktop/School/ELEC5200/CPUDesignPart3/CPUDesignPart3.srcs/sim_1/new/branch_control_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module branch_control_tb
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/bobog/Desktop/School/ELEC5200/CPUDesignPart3/CPUDesignPart3.sim/sim_1/behav/xsim'
+"xelab -wto 97ad54a7ba28423395c8994e8018af31 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot branch_control_tb_behav xil_defaultlib.branch_control_tb xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator v2021.1
+Copyright 1986-1999, 2001-2021 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2021.1/bin/unwrapped/win64.o/xelab.exe -wto 97ad54a7ba28423395c8994e8018af31 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot branch_control_tb_behav xil_defaultlib.branch_control_tb xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.branch_control
+Compiling module xil_defaultlib.branch_control_tb
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot branch_control_tb_behav
+
+****** Webtalk v2021.1 (64-bit)
+  **** SW Build 3247384 on Thu Jun 10 19:36:33 MDT 2021
+  **** IP Build 3246043 on Fri Jun 11 00:30:35 MDT 2021
+    ** Copyright 1986-2021 Xilinx, Inc. All Rights Reserved.
+
+source C:/Users/bobog/Desktop/School/ELEC5200/CPUDesignPart3/CPUDesignPart3.sim/sim_1/behav/xsim/xsim.dir/branch_control_tb_behav/webtalk/xsim_webtalk.tcl -notrace
+INFO: [Common 17-186] 'C:/Users/bobog/Desktop/School/ELEC5200/CPUDesignPart3/CPUDesignPart3.sim/sim_1/behav/xsim/xsim.dir/branch_control_tb_behav/webtalk/usage_statistics_ext_xsim.xml' has been successfully sent to Xilinx on Sun Mar 13 22:50:33 2022. For additional details about this file, please refer to the WebTalk help file at D:/Xilinx/Vivado/2021.1/doc/webtalk_introduction.html.
+INFO: [Common 17-206] Exiting Webtalk at Sun Mar 13 22:50:33 2022...
+run_program: Time (s): cpu = 00:00:00 ; elapsed = 00:00:06 . Memory (MB): peak = 1137.508 ; gain = 0.000
+INFO: [USF-XSim-69] 'elaborate' step finished in '6' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'C:/Users/bobog/Desktop/School/ELEC5200/CPUDesignPart3/CPUDesignPart3.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "branch_control_tb_behav -key {Behavioral:sim_1:Functional:branch_control_tb} -tclbatch {branch_control_tb.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Time resolution is 1 ps
+source branch_control_tb.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'branch_control_tb_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:05 ; elapsed = 00:00:10 . Memory (MB): peak = 1137.508 ; gain = 0.000
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+close_sim: Time (s): cpu = 00:00:02 ; elapsed = 00:00:06 . Memory (MB): peak = 1137.508 ; gain = 0.000
+set_property SOURCE_SET sources_1 [get_filesets sim_1]
+close [ open C:/Users/bobog/Desktop/School/ELEC5200/CPUDesignPart3/CPUDesignPart3.srcs/sim_1/new/reg_file_tb.v w ]
+add_files -fileset sim_1 C:/Users/bobog/Desktop/School/ELEC5200/CPUDesignPart3/CPUDesignPart3.srcs/sim_1/new/reg_file_tb.v
+update_compile_order -fileset sim_1
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-12493] Simulation top is 'branch_control_tb'
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/bobog/Desktop/School/ELEC5200/CPUDesignPart3/CPUDesignPart3.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from 'D:/Xilinx/Vivado/2021.1/tps/boost_1_72_0'
+INFO: [SIM-utils-54] Inspecting design source files for 'branch_control_tb' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/bobog/Desktop/School/ELEC5200/CPUDesignPart3/CPUDesignPart3.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj branch_control_tb_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/bobog/Desktop/School/ELEC5200/CPUDesignPart3/CPUDesignPart3.srcs/sources_1/new/branch_control.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module branch_control
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/bobog/Desktop/School/ELEC5200/CPUDesignPart3/CPUDesignPart3.srcs/sim_1/new/branch_control_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module branch_control_tb
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/bobog/Desktop/School/ELEC5200/CPUDesignPart3/CPUDesignPart3.sim/sim_1/behav/xsim'
+INFO: [Common 17-41] Interrupt caught. Command should exit soon.
+"xelab -wto 97ad54a7ba28423395c8994e8018af31 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot branch_control_tb_behav xil_defaultlib.branch_control_tb xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator v2021.1
+Copyright 1986-1999, 2001-2021 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2021.1/bin/unwrapped/win64.o/xelab.exe -wto 97ad54a7ba28423395c8994e8018af31 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot branch_control_tb_behav xil_defaultlib.branch_control_tb xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.branch_control
+Compiling module xil_defaultlib.branch_control_tb
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot branch_control_tb_behav
+INFO: [Common 17-344] 'run_program' was cancelled
+INFO: [Vivado 12-5357] 'elaborate' step aborted
+INFO: [Common 17-344] 'launch_simulation' was cancelled
+set_property top reg_file_tb [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+update_compile_order -fileset sim_1
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-12493] Simulation top is 'reg_file_tb'
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/bobog/Desktop/School/ELEC5200/CPUDesignPart3/CPUDesignPart3.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from 'D:/Xilinx/Vivado/2021.1/tps/boost_1_72_0'
+INFO: [SIM-utils-54] Inspecting design source files for 'reg_file_tb' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/bobog/Desktop/School/ELEC5200/CPUDesignPart3/CPUDesignPart3.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj reg_file_tb_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/bobog/Desktop/School/ELEC5200/CPUDesignPart3/CPUDesignPart3.srcs/sources_1/new/reg_file.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module reg_file
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/bobog/Desktop/School/ELEC5200/CPUDesignPart3/CPUDesignPart3.srcs/sim_1/new/reg_file_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module reg_file_tb
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/bobog/Desktop/School/ELEC5200/CPUDesignPart3/CPUDesignPart3.sim/sim_1/behav/xsim'
+"xelab -wto 97ad54a7ba28423395c8994e8018af31 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot reg_file_tb_behav xil_defaultlib.reg_file_tb xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator v2021.1
+Copyright 1986-1999, 2001-2021 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2021.1/bin/unwrapped/win64.o/xelab.exe -wto 97ad54a7ba28423395c8994e8018af31 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot reg_file_tb_behav xil_defaultlib.reg_file_tb xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.reg_file
+Compiling module xil_defaultlib.reg_file_tb
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot reg_file_tb_behav
+
+****** Webtalk v2021.1 (64-bit)
+  **** SW Build 3247384 on Thu Jun 10 19:36:33 MDT 2021
+  **** IP Build 3246043 on Fri Jun 11 00:30:35 MDT 2021
+    ** Copyright 1986-2021 Xilinx, Inc. All Rights Reserved.
+
+source C:/Users/bobog/Desktop/School/ELEC5200/CPUDesignPart3/CPUDesignPart3.sim/sim_1/behav/xsim/xsim.dir/reg_file_tb_behav/webtalk/xsim_webtalk.tcl -notrace
+INFO: [Common 17-186] 'C:/Users/bobog/Desktop/School/ELEC5200/CPUDesignPart3/CPUDesignPart3.sim/sim_1/behav/xsim/xsim.dir/reg_file_tb_behav/webtalk/usage_statistics_ext_xsim.xml' has been successfully sent to Xilinx on Sun Mar 13 23:24:26 2022. For additional details about this file, please refer to the WebTalk help file at D:/Xilinx/Vivado/2021.1/doc/webtalk_introduction.html.
+INFO: [Common 17-206] Exiting Webtalk at Sun Mar 13 23:24:26 2022...
+run_program: Time (s): cpu = 00:00:00 ; elapsed = 00:00:06 . Memory (MB): peak = 1137.508 ; gain = 0.000
+INFO: [USF-XSim-69] 'elaborate' step finished in '5' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'C:/Users/bobog/Desktop/School/ELEC5200/CPUDesignPart3/CPUDesignPart3.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "reg_file_tb_behav -key {Behavioral:sim_1:Functional:reg_file_tb} -tclbatch {reg_file_tb.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Time resolution is 1 ps
+source reg_file_tb.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'reg_file_tb_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:02 ; elapsed = 00:00:09 . Memory (MB): peak = 1137.508 ; gain = 0.000
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+close_sim: Time (s): cpu = 00:00:01 ; elapsed = 00:00:05 . Memory (MB): peak = 1137.508 ; gain = 0.000
+exit
+INFO: [Common 17-206] Exiting Vivado at Sun Mar 13 23:41:04 2022...
